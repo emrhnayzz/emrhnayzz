@@ -4,7 +4,7 @@ Business Informatics student at Ernst-Abbe-Hochschule Jena. I design, build and 
 
 **Portfolio:** [emirhanayaz.de](https://emirhanayaz.de)
 
-**Open to working-student (Werkstudent) roles**, up to 20 hours per week, in Jena or remote.
+**Open to software development roles** alongside my studies, in Jena or remote.
 
 ## Apps in production
 
