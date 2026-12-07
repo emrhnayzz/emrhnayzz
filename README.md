@@ -2,6 +2,8 @@
 
 Business Informatics student at Ernst-Abbe-Hochschule Jena. I design, build and ship my own mobile apps. Four of them are live on the App Store, one also on Google Play.
 
+**Portfolio:** [emirhanayaz.de](https://emirhanayaz.de)
+
 **Open to working-student (Werkstudent) roles**, up to 20 hours per week, in Jena or remote.
 
 ## Apps in production
@@ -28,5 +30,6 @@ The source code of these apps is private because they are live products. I am ha
 
 ## Contact
 
+- Portfolio: [emirhanayaz.de](https://emirhanayaz.de)
 - [App Store developer page](https://apps.apple.com/de/developer/emirhan-ayaz/id1869146259)
 - Languages: Turkish (native), German (C1), English
